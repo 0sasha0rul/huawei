@@ -1,0 +1,5691 @@
+[
+  {
+    "type": "two_paths",
+    "source_node": 168463460,
+    "sink_node": 168445260,
+    "delay_upper_bound_x": 921,
+    "delay_upper_bound_y": 3873,
+    "delay_difference_upper_bound": 2952,
+    "hop_count_upper_bound": 30,
+    "must_have_nodes_sets_x": [
+      [
+        168463560,
+        168430384,
+        168463425,
+        168430380
+      ],
+      [
+        168430377,
+        168479537,
+        168432697,
+        168480764
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463493,
+        168479537,
+        168463504,
+        168429330
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463522,
+        168463439,
+        168463581,
+        168463396
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168438386,
+        168463452,
+        168436372,
+        168443942
+      ],
+      [
+        168432137,
+        168440384,
+        168440685,
+        168430376
+      ],
+      [
+        168432329,
+        168436128,
+        168463377,
+        168463518
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463453,
+    "sink_node": 168483514,
+    "delay_upper_bound_x": 2613,
+    "delay_upper_bound_y": 9249,
+    "delay_difference_upper_bound": 6636,
+    "hop_count_upper_bound": 32,
+    "must_have_nodes_sets_x": [
+      [
+        168463532,
+        168463516,
+        168443437,
+        168463495
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463368,
+        168432167,
+        168463494,
+        168463397
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463407,
+        168430377,
+        168446701,
+        168433095
+      ],
+      [
+        168478494,
+        168463373,
+        168463558,
+        168463379
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168433396,
+        168463441,
+        168430381,
+        168463446
+      ],
+      [
+        168463379,
+        168463484,
+        168444129,
+        168430376
+      ],
+      [
+        168430829,
+        168463447,
+        168463504,
+        168430388
+      ],
+      [
+        168432192,
+        168463463,
+        168432630,
+        168463391
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168432374,
+    "sink_node": 168430396,
+    "delay_upper_bound_x": 2538,
+    "delay_upper_bound_y": 4020,
+    "delay_difference_upper_bound": 1482,
+    "hop_count_upper_bound": 22,
+    "must_have_nodes_sets_x": [
+      [
+        168463374,
+        168444459,
+        168428982,
+        168432363
+      ],
+      [
+        168463373,
+        168430380,
+        168463558,
+        168463503
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168430378,
+        168432648,
+        168430394,
+        168430782
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168430387,
+    "sink_node": 168441451,
+    "delay_upper_bound_x": 1236,
+    "delay_upper_bound_y": 2127,
+    "delay_difference_upper_bound": 891,
+    "hop_count_upper_bound": 14,
+    "must_have_nodes_sets_x": [
+      [
+        168432340,
+        168429556,
+        168486277,
+        168430375
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168478139,
+        168428807,
+        168445131,
+        168463504
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168436126,
+        168463514,
+        168432140,
+        168430388
+      ],
+      [
+        168446298,
+        168432519,
+        168463491,
+        168432204
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168445259,
+    "sink_node": 168463532,
+    "delay_upper_bound_x": 1197,
+    "delay_upper_bound_y": 2349,
+    "delay_difference_upper_bound": 1152,
+    "hop_count_upper_bound": 18,
+    "must_have_nodes_sets_x": [
+      [
+        168432329,
+        168463377,
+        168433324,
+        168463480
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168430377,
+        168463422,
+        168431068,
+        168445259
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463441,
+        168463522,
+        168463596,
+        168463398
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168481198,
+        168432363,
+        168463379,
+        168430390
+      ],
+      [
+        168436325,
+        168463406,
+        168463515,
+        168433540
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463516,
+    "sink_node": 168463399,
+    "delay_upper_bound_x": 2193,
+    "delay_upper_bound_y": 6837,
+    "delay_difference_upper_bound": 4644,
+    "hop_count_upper_bound": 46,
+    "must_have_nodes_sets_x": [
+      [
+        168463405,
+        168436156,
+        168442965,
+        168430377
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463490,
+        168477976,
+        168430382,
+        168463495
+      ],
+      [
+        168428982,
+        168463394,
+        168432618,
+        168443473
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463375,
+        168463381,
+        168441309
+      ],
+      [
+        168434130,
+        168436382,
+        168432603,
+        168432344
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463497,
+        168430735,
+        168432204,
+        168429888
+      ],
+      [
+        168432771,
+        168430396,
+        168431960
+      ],
+      [
+        168483598,
+        168428982,
+        168431886,
+        168430386
+      ],
+      [
+        168434168,
+        168463600,
+        168432996,
+        168432484
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168443157,
+    "sink_node": 168463530,
+    "delay_upper_bound_x": 1317,
+    "delay_upper_bound_y": 1953,
+    "delay_difference_upper_bound": 636,
+    "hop_count_upper_bound": 10,
+    "must_have_nodes_sets_x": [
+      [
+        168430684,
+        168463373,
+        168430384,
+        168429556
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168439693,
+        168463415,
+        168433164,
+        168430375
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463424,
+        168463398,
+        168437719,
+        168430388
+      ],
+      [
+        168434055,
+        168481659,
+        168463396,
+        168433487
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463497,
+        168463529,
+        168433648,
+        168436180
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463600,
+    "sink_node": 168441109,
+    "delay_upper_bound_x": 2307,
+    "delay_upper_bound_y": 3288,
+    "delay_difference_upper_bound": 981,
+    "hop_count_upper_bound": 22,
+    "must_have_nodes_sets_x": [
+      [
+        168432086,
+        168432269,
+        168430391,
+        168428810
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168432981,
+        168432480,
+        168430386,
+        168430389
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168433302,
+        168432374,
+        168463394,
+        168463374
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463492,
+    "sink_node": 168463396,
+    "delay_upper_bound_x": 2871,
+    "delay_upper_bound_y": 1920,
+    "delay_difference_upper_bound": 951,
+    "hop_count_upper_bound": 16,
+    "must_have_nodes_sets_x": [
+      [
+        168463497,
+        168445051,
+        168433540,
+        168438291
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168446207,
+        168430393,
+        168463595,
+        168463538
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168429841,
+        168463464,
+        168432290,
+        168463495
+      ],
+      [
+        168432771,
+        168430392,
+        168463394,
+        168463484
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463460,
+        168463498,
+        168463505,
+        168463374
+      ],
+      [
+        168439360,
+        168434055,
+        168438891,
+        168430375
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168445260,
+    "sink_node": 168482853,
+    "delay_upper_bound_x": 3402,
+    "delay_upper_bound_y": 5154,
+    "delay_difference_upper_bound": 1752,
+    "hop_count_upper_bound": 26,
+    "must_have_nodes_sets_x": [
+      [
+        168437937,
+        168463519,
+        168463498,
+        168463538
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463495,
+        168432480,
+        168430384,
+        168430375
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168428811,
+        168430394,
+        168431537,
+        168463503
+      ],
+      [
+        168463560,
+        168463379,
+        168432363,
+        168444034
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168441147,
+        168463394,
+        168441061,
+        168430396
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463376,
+    "sink_node": 168443154,
+    "delay_upper_bound_x": 1554,
+    "delay_upper_bound_y": 2685,
+    "delay_difference_upper_bound": 1131,
+    "hop_count_upper_bound": 12,
+    "must_have_nodes_sets_x": [
+      [
+        168463501,
+        168485360,
+        168463379,
+        168432344
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168437687,
+        168430384,
+        168436907,
+        168463538
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168430392,
+        168432138,
+        168482235,
+        168430377
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463501,
+        168482853,
+        168446884,
+        168463379
+      ],
+      [
+        168463498,
+        168430602,
+        168463502,
+        168463522
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463550,
+    "sink_node": 168445532,
+    "delay_upper_bound_x": 1470,
+    "delay_upper_bound_y": 3621,
+    "delay_difference_upper_bound": 2151,
+    "hop_count_upper_bound": 32,
+    "must_have_nodes_sets_x": [
+      [
+        168463421,
+        168463508,
+        168432519,
+        168463504
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463455,
+        168485192,
+        168430384,
+        168463396
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168481042,
+        168443142,
+        168486450,
+        168487065
+      ],
+      [
+        168431186,
+        168463525,
+        168463407,
+        168430377
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463420,
+    "sink_node": 168481670,
+    "delay_upper_bound_x": 1152,
+    "delay_upper_bound_y": 2778,
+    "delay_difference_upper_bound": 1626,
+    "hop_count_upper_bound": 16,
+    "must_have_nodes_sets_x": [
+      [
+        168430385,
+        168430394,
+        168463595,
+        168430386
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463512,
+        168434504,
+        168463378,
+        168463448
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463417,
+        168441663,
+        168463431,
+        168463379
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168458504,
+        168463429,
+        168432473,
+        168443734
+      ],
+      [
+        168463414,
+        168463381,
+        168435162,
+        168433243
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463498,
+    "sink_node": 168435548,
+    "delay_upper_bound_x": 2259,
+    "delay_upper_bound_y": 3624,
+    "delay_difference_upper_bound": 1365,
+    "hop_count_upper_bound": 26,
+    "must_have_nodes_sets_x": [
+      [
+        168428811,
+        168463596,
+        168428813,
+        168432306
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168430381,
+        168429748,
+        168463483,
+        168430395
+      ],
+      [
+        168463381,
+        168433898,
+        168443201,
+        168443464
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168433326,
+        168432434,
+        168463372,
+        168463503
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463453,
+        168436363,
+        168439259,
+        168463381
+      ],
+      [
+        168443582,
+        168463397,
+        168430377,
+        168483110
+      ],
+      [
+        168433648,
+        168432091,
+        168477753,
+        168463480
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168477648,
+    "sink_node": 168463375,
+    "delay_upper_bound_x": 2862,
+    "delay_upper_bound_y": 5676,
+    "delay_difference_upper_bound": 2814,
+    "hop_count_upper_bound": 28,
+    "must_have_nodes_sets_x": [
+      [
+        168463374,
+        168431890,
+        168430396,
+        168432596
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168446342,
+        168463550,
+        168430384,
+        168487065
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168435639,
+        168444533,
+        168430376,
+        168481969
+      ]
+    ],
+    "must_have_nodes_lists_y": [],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463560,
+    "sink_node": 168463463,
+    "delay_upper_bound_x": 1716,
+    "delay_upper_bound_y": 3141,
+    "delay_difference_upper_bound": 1425,
+    "hop_count_upper_bound": 14,
+    "must_have_nodes_sets_x": [
+      [
+        168447187,
+        168436907,
+        168430391,
+        168463396
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463494,
+        168463497,
+        168432364,
+        168463517
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168431972,
+    "sink_node": 168443157,
+    "delay_upper_bound_x": 3504,
+    "delay_upper_bound_y": 3324,
+    "delay_difference_upper_bound": 180,
+    "hop_count_upper_bound": 20,
+    "must_have_nodes_sets_x": [
+      [
+        168432984,
+        168479537,
+        168430276,
+        168430376
+      ],
+      [
+        168463397,
+        168430394,
+        168463518
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463583,
+        168463537,
+        168463538,
+        168463518
+      ],
+      [
+        168463497,
+        168480622,
+        168432519,
+        168463502
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168433525,
+        168463409,
+        168432429,
+        168463396
+      ],
+      [
+        168463417,
+        168463515,
+        168463422,
+        168432204
+      ],
+      [
+        168443498,
+        168442111,
+        168436101,
+        168430375
+      ],
+      [
+        168463449,
+        168463520,
+        168463400,
+        168446558
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463495,
+        168434518,
+        168432687,
+        168484549
+      ],
+      [
+        168440497,
+        168430394,
+        168428817,
+        168429556
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168430386,
+    "sink_node": 168463406,
+    "delay_upper_bound_x": 3066,
+    "delay_upper_bound_y": 3594,
+    "delay_difference_upper_bound": 528,
+    "hop_count_upper_bound": 36,
+    "must_have_nodes_sets_x": [
+      [
+        168463399,
+        168463461,
+        168482414,
+        168446558
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463525,
+        168463405,
+        168463507,
+        168435624
+      ],
+      [
+        168463504,
+        168432269,
+        168431536,
+        168429691
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168435717,
+        168432362,
+        168445508,
+        168430384
+      ],
+      [
+        168430383,
+        168463373,
+        168463409,
+        168432382
+      ],
+      [
+        168432329,
+        168432039,
+        168432275,
+        168447017
+      ],
+      [
+        168441148,
+        168443928,
+        168486404,
+        168432381
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463523,
+    "sink_node": 168463448,
+    "delay_upper_bound_x": 1953,
+    "delay_upper_bound_y": 3072,
+    "delay_difference_upper_bound": 1119,
+    "hop_count_upper_bound": 20,
+    "must_have_nodes_sets_x": [
+      [
+        168463374,
+        168432321,
+        168463420
+      ],
+      [
+        168436174,
+        168481602,
+        168442759,
+        168435161
+      ],
+      [
+        168463373,
+        168440045,
+        168430002,
+        168432306
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168430377,
+        168478413,
+        168485372,
+        168433274
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168433690,
+        168463448,
+        168430388
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168433862,
+        168463368,
+        168463539,
+        168463412
+      ],
+      [
+        168463449,
+        168463413,
+        168463521,
+        168432306
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168487297,
+    "sink_node": 168486450,
+    "delay_upper_bound_x": 3714,
+    "delay_upper_bound_y": 3489,
+    "delay_difference_upper_bound": 225,
+    "hop_count_upper_bound": 24,
+    "must_have_nodes_sets_x": [
+      [
+        168463374,
+        168463394,
+        168430147,
+        168432349
+      ],
+      [
+        168432306,
+        168430245,
+        168463411,
+        168432831
+      ],
+      [
+        168463414,
+        168428809
+      ],
+      [
+        168430388,
+        168429938,
+        168463397,
+        168431960
+      ],
+      [
+        168463413,
+        168441777,
+        168463385,
+        168463391
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168443582,
+        168485586,
+        168485002,
+        168463396
+      ],
+      [
+        168463451,
+        168458504,
+        168430245,
+        168432329
+      ],
+      [
+        168442111,
+        168436372,
+        168481147
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168428811,
+        168432642,
+        168463379,
+        168463495
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168430392,
+        168463394,
+        168443201,
+        168435268
+      ],
+      [
+        168477776,
+        168479889,
+        168443005,
+        168479291
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168441109,
+    "sink_node": 168445369,
+    "delay_upper_bound_x": 3573,
+    "delay_upper_bound_y": 7044,
+    "delay_difference_upper_bound": 3471,
+    "hop_count_upper_bound": 52,
+    "must_have_nodes_sets_x": [
+      [
+        168463429,
+        168463543,
+        168433599,
+        168430377
+      ],
+      [
+        168430376,
+        168444459,
+        168442759,
+        168445910
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463516,
+        168463519,
+        168463372,
+        168430375
+      ],
+      [
+        168428813,
+        168469614,
+        168429888
+      ],
+      [
+        168463538,
+        168463578,
+        168463520,
+        168436907
+      ],
+      [
+        168463522,
+        168428811,
+        168463405,
+        168463417
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463420,
+        168445765,
+        168487036,
+        168445965
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168430383,
+        168433395,
+        168429408,
+        168432329
+      ],
+      [
+        168430378,
+        168430395,
+        168433037,
+        168436086
+      ],
+      [
+        168432732,
+        168477754,
+        168463396,
+        168463418
+      ],
+      [
+        168431906,
+        168432156,
+        168463431,
+        168428813
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168477753,
+    "sink_node": 168436252,
+    "delay_upper_bound_x": 1794,
+    "delay_upper_bound_y": 2670,
+    "delay_difference_upper_bound": 876,
+    "hop_count_upper_bound": 30,
+    "must_have_nodes_sets_x": [
+      [
+        168430384,
+        168463482,
+        168444722,
+        168430380
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168445242,
+        168433243,
+        168432349,
+        168436252
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168433309,
+        168463482,
+        168482042,
+        168481880
+      ],
+      [
+        168444432,
+        168430384,
+        168463523
+      ],
+      [
+        168463532,
+        168463550,
+        168445643,
+        168428982
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168428811,
+    "sink_node": 168430380,
+    "delay_upper_bound_x": 4254,
+    "delay_upper_bound_y": 1620,
+    "delay_difference_upper_bound": 2634,
+    "hop_count_upper_bound": 22,
+    "must_have_nodes_sets_x": [
+      [
+        168434400,
+        168479540,
+        168433993,
+        168430376
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168428810,
+        168463504,
+        168431536,
+        168430671
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168430377,
+        168479537,
+        168433340,
+        168481166
+      ],
+      [
+        168430392,
+        168438252,
+        168443734,
+        168463497
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463494,
+        168463428,
+        168433296,
+        168430376
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463439,
+    "sink_node": 168463553,
+    "delay_upper_bound_x": 3789,
+    "delay_upper_bound_y": 17451,
+    "delay_difference_upper_bound": 13662,
+    "hop_count_upper_bound": 10,
+    "must_have_nodes_sets_x": [
+      [
+        168443932,
+        168463525,
+        168463373,
+        168463379
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463480,
+        168433408,
+        168463484,
+        168444274
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463372,
+    "sink_node": 168442111,
+    "delay_upper_bound_x": 1014,
+    "delay_upper_bound_y": 1347,
+    "delay_difference_upper_bound": 333,
+    "hop_count_upper_bound": 18,
+    "must_have_nodes_sets_x": [
+      [
+        168463424,
+        168463386,
+        168463507,
+        168463593
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168479328,
+        168432308,
+        168463372
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168435548,
+        168433506,
+        168435310,
+        168435408
+      ],
+      [
+        168439825,
+        168433309,
+        168484245,
+        168440517
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463528,
+    "sink_node": 168457732,
+    "delay_upper_bound_x": 34815,
+    "delay_upper_bound_y": 38856,
+    "delay_difference_upper_bound": 4041,
+    "hop_count_upper_bound": 10,
+    "must_have_nodes_sets_x": [
+      [
+        168430383,
+        168463485,
+        168429556,
+        168463495
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168444477,
+        168431890,
+        168430391,
+        168463396
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168447093,
+        168438976,
+        168463397,
+        168463497
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463467,
+        168432504,
+        168444716,
+        168434884
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463451,
+    "sink_node": 168428982,
+    "delay_upper_bound_x": 1977,
+    "delay_upper_bound_y": 3405,
+    "delay_difference_upper_bound": 1428,
+    "hop_count_upper_bound": 30,
+    "must_have_nodes_sets_x": [
+      [
+        168463429,
+        168441448,
+        168463417,
+        168463381
+      ],
+      [
+        168463452,
+        168477753,
+        168477758,
+        168444891
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168442028,
+        168430390,
+        168429494,
+        168463384
+      ],
+      [
+        168463386,
+        168433296,
+        168433540,
+        168463518
+      ],
+      [
+        168463516,
+        168432357,
+        168443927,
+        168481969
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168431906,
+        168463394,
+        168443201,
+        168439187
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168432648,
+        168436032,
+        168433495,
+        168430377
+      ],
+      [
+        168463493,
+        168428817,
+        168431068,
+        168437887
+      ],
+      [
+        168442942,
+        168444906,
+        168463386,
+        168463415
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463374,
+    "sink_node": 168477723,
+    "delay_upper_bound_x": 948,
+    "delay_upper_bound_y": 2670,
+    "delay_difference_upper_bound": 1722,
+    "hop_count_upper_bound": 22,
+    "must_have_nodes_sets_x": [
+      [
+        168463423,
+        168463541,
+        168442965,
+        168446564
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168482801,
+        168432755,
+        168434371,
+        168481969
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168477906,
+        168463527,
+        168434770,
+        168463418
+      ],
+      [
+        168434651,
+        168463524,
+        168443946,
+        168463385
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168428813,
+    "sink_node": 168463559,
+    "delay_upper_bound_x": 2649,
+    "delay_upper_bound_y": 3414,
+    "delay_difference_upper_bound": 765,
+    "hop_count_upper_bound": 18,
+    "must_have_nodes_sets_x": [
+      [
+        168463528,
+        168463560,
+        168463496,
+        168463597
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168432339,
+        168463411,
+        168430273,
+        168463396
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168428982,
+        168430394,
+        168428809,
+        168432302
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168428807,
+    "sink_node": 168463523,
+    "delay_upper_bound_x": 2238,
+    "delay_upper_bound_y": 2571,
+    "delay_difference_upper_bound": 333,
+    "hop_count_upper_bound": 22,
+    "must_have_nodes_sets_x": [
+      [
+        168430384,
+        168463561,
+        168433243,
+        168441278
+      ],
+      [
+        168463396,
+        168481587,
+        168431886,
+        168483028
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168478413,
+        168435945,
+        168479280,
+        168441071
+      ],
+      [
+        168463532,
+        168463540,
+        168436174,
+        168438846
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168432738,
+        168444540,
+        168463489,
+        168430377
+      ],
+      [
+        168430368,
+        168428811,
+        168477553,
+        168433326
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463506,
+        168463453,
+        168463451,
+        168432278
+      ],
+      [
+        168446541,
+        168463379,
+        168445347,
+        168432997
+      ],
+      [
+        168463532,
+        168463595,
+        168463537,
+        168481546
+      ],
+      [
+        168444432,
+        168483948,
+        168441451,
+        168477422
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463417,
+    "sink_node": 168463543,
+    "delay_upper_bound_x": 1698,
+    "delay_upper_bound_y": 2292,
+    "delay_difference_upper_bound": 594,
+    "hop_count_upper_bound": 10,
+    "must_have_nodes_sets_x": [],
+    "must_have_nodes_sets_y": [],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168478539,
+    "sink_node": 168463483,
+    "delay_upper_bound_x": 822,
+    "delay_upper_bound_y": 1059,
+    "delay_difference_upper_bound": 237,
+    "hop_count_upper_bound": 16,
+    "must_have_nodes_sets_x": [
+      [
+        168430390,
+        168432107,
+        168430388,
+        168432486
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168429557,
+        168432981,
+        168430829,
+        168463451
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168463460,
+        168441056,
+        168463375,
+        168463492
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463391,
+    "sink_node": 168444906,
+    "delay_upper_bound_x": 2988,
+    "delay_upper_bound_y": 4779,
+    "delay_difference_upper_bound": 1791,
+    "hop_count_upper_bound": 34,
+    "must_have_nodes_sets_x": [
+      [
+        168463431,
+        168432732,
+        168432047,
+        168430390
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463417,
+        168463397,
+        168463405,
+        168442965
+      ],
+      [
+        168463379,
+        168463573,
+        168432690,
+        168446172
+      ],
+      [
+        168463522,
+        168432360,
+        168463502,
+        168463483
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463536,
+        168444906,
+        168463386,
+        168479537
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463431,
+        168430394,
+        168429889,
+        168445313
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463428,
+    "sink_node": 168463441,
+    "delay_upper_bound_x": 2436,
+    "delay_upper_bound_y": 4842,
+    "delay_difference_upper_bound": 2406,
+    "hop_count_upper_bound": 16,
+    "must_have_nodes_sets_x": [
+      [
+        168432642,
+        168432351,
+        168433159,
+        168430377
+      ]
+    ],
+    "must_have_nodes_sets_y": [],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168463421,
+        168463517,
+        168433165
+      ],
+      [
+        168463536,
+        168432432,
+        168463522,
+        168443582
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168432893,
+    "sink_node": 168484245,
+    "delay_upper_bound_x": 4269,
+    "delay_upper_bound_y": 2577,
+    "delay_difference_upper_bound": 1692,
+    "hop_count_upper_bound": 36,
+    "must_have_nodes_sets_x": [
+      [
+        168463497,
+        168463515,
+        168463491,
+        168463522
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168441777,
+        168430377,
+        168447017,
+        168463523
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168432932,
+        168433690,
+        168463485,
+        168430375
+      ],
+      [
+        168430394,
+        168463406,
+        168463396,
+        168463499
+      ],
+      [
+        168463455,
+        168463463,
+        168436105
+      ],
+      [
+        168443946,
+        168432893,
+        168433001,
+        168463449
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168439170,
+        168463372,
+        168463514,
+        168433037
+      ],
+      [
+        168428811,
+        168435548,
+        168433506,
+        168430375
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168479309,
+    "sink_node": 168436101,
+    "delay_upper_bound_x": 1227,
+    "delay_upper_bound_y": 2763,
+    "delay_difference_upper_bound": 1536,
+    "hop_count_upper_bound": 16,
+    "must_have_nodes_sets_x": [
+      [
+        168463374,
+        168432596,
+        168479443,
+        168445369
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168479309,
+        168463550,
+        168445508,
+        168463522
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168486450,
+        168446019,
+        168463379,
+        168477727
+      ],
+      [
+        168432192,
+        168443956,
+        168432091,
+        168430388
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168482754,
+    "sink_node": 168463494,
+    "delay_upper_bound_x": 3078,
+    "delay_upper_bound_y": 3909,
+    "delay_difference_upper_bound": 831,
+    "hop_count_upper_bound": 28,
+    "must_have_nodes_sets_x": [
+      [
+        168441777,
+        168463397,
+        168439231,
+        168463414
+      ],
+      [
+        168463447,
+        168485790,
+        168487036,
+        168433401
+      ],
+      [
+        168463494,
+        168429690,
+        168463391
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168435161,
+        168485586,
+        168443142,
+        168436174
+      ],
+      [
+        168463374,
+        168430002,
+        168430381,
+        168432754
+      ],
+      [
+        168463541,
+        168429841,
+        168429556
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168429889,
+        168428817,
+        168435547,
+        168432306
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463406,
+        168430602,
+        168463504,
+        168432473
+      ],
+      [
+        168463424,
+        168463512,
+        168463522,
+        168429843
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168432686,
+    "sink_node": 168463564,
+    "delay_upper_bound_x": 3153,
+    "delay_upper_bound_y": 2811,
+    "delay_difference_upper_bound": 342,
+    "hop_count_upper_bound": 28,
+    "must_have_nodes_sets_x": [
+      [
+        168428811,
+        168441148,
+        168430230,
+        168433506
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168433550,
+        168463516,
+        168430384,
+        168441278
+      ],
+      [
+        168432756,
+        168441584,
+        168432738,
+        168432972
+      ],
+      [
+        168463452,
+        168436372,
+        168443005,
+        168477776
+      ],
+      [
+        168443471,
+        168478175,
+        168444034,
+        168430377
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463505,
+        168463430,
+        168430102,
+        168430377
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463546,
+        168463477,
+        168482754,
+        168463373
+      ],
+      [
+        168463377,
+        168432603,
+        168463378,
+        168432330
+      ],
+      [
+        168443471,
+        168438668,
+        168446965,
+        168432696
+      ],
+      [
+        168463484,
+        168432756,
+        168432364,
+        168432946
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463413,
+    "sink_node": 168432374,
+    "delay_upper_bound_x": 2481,
+    "delay_upper_bound_y": 6612,
+    "delay_difference_upper_bound": 4131,
+    "hop_count_upper_bound": 38,
+    "must_have_nodes_sets_x": [
+      [
+        168477976,
+        168479000,
+        168430829,
+        168431828
+      ],
+      [
+        168430384,
+        168438580,
+        168429613,
+        168432618
+      ],
+      [
+        168463504,
+        168432771,
+        168433370
+      ],
+      [
+        168463480,
+        168463453,
+        168434264
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168433686,
+        168429494,
+        168430391,
+        168432306
+      ],
+      [
+        168463414,
+        168432838,
+        168463378,
+        168446613
+      ],
+      [
+        168463507,
+        168463485,
+        168438321
+      ],
+      [
+        168436105,
+        168443203,
+        168483204
+      ],
+      [
+        168463491,
+        168463516,
+        168463522,
+        168463514
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168433862,
+        168433158,
+        168430388
+      ],
+      [
+        168432738,
+        168433648,
+        168463522
+      ],
+      [
+        168463447,
+        168432708,
+        168436174,
+        168433171
+      ],
+      [
+        168463374,
+        168434292,
+        168463415,
+        168430376
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463414,
+        168433312,
+        168436126,
+        168431962
+      ],
+      [
+        168463386,
+        168432272,
+        168439170,
+        168463506
+      ],
+      [
+        168463508,
+        168463415,
+        168463405,
+        168433540
+      ],
+      [
+        168444177,
+        168442150,
+        168430376,
+        168433290
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168432331,
+    "sink_node": 168463406,
+    "delay_upper_bound_x": 1689,
+    "delay_upper_bound_y": 4950,
+    "delay_difference_upper_bound": 3261,
+    "hop_count_upper_bound": 26,
+    "must_have_nodes_sets_x": [
+      [
+        168463576,
+        168463532,
+        168463579,
+        168463581
+      ],
+      [
+        168463530,
+        168430381,
+        168434264,
+        168434055
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463397,
+        168444645,
+        168442965
+      ],
+      [
+        168463405,
+        168432432,
+        168432089,
+        168463418
+      ],
+      [
+        168463391,
+        168432630,
+        168431962
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168430384,
+        168463522,
+        168463523
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168432549,
+        168429572,
+        168463574,
+        168430375
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463569,
+    "sink_node": 168445259,
+    "delay_upper_bound_x": 1905,
+    "delay_upper_bound_y": 5493,
+    "delay_difference_upper_bound": 3588,
+    "hop_count_upper_bound": 36,
+    "must_have_nodes_sets_x": [
+      [
+        168463381,
+        168447219,
+        168433690,
+        168463565
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168434024,
+        168444031,
+        168442412,
+        168430375
+      ],
+      [
+        168463522,
+        168432360,
+        168432946,
+        168463517
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463394,
+        168463372,
+        168463378,
+        168432306
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463399,
+        168447366,
+        168463491
+      ],
+      [
+        168433441,
+        168463405,
+        168436449
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168478175,
+    "sink_node": 168485186,
+    "delay_upper_bound_x": 984,
+    "delay_upper_bound_y": 2517,
+    "delay_difference_upper_bound": 1533,
+    "hop_count_upper_bound": 20,
+    "must_have_nodes_sets_x": [
+      [
+        168484306,
+        168463532,
+        168485372,
+        168430396
+      ],
+      [
+        168431828,
+        168430837,
+        168429748,
+        168430003
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168432272,
+        168463512,
+        168463378,
+        168433690
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168432781,
+        168430829,
+        168463522,
+        168429391
+      ],
+      [
+        168432716,
+        168432772,
+        168436174,
+        168432754
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463530,
+        168463377,
+        168436076,
+        168434130
+      ],
+      [
+        168443320,
+        168481198,
+        168432606,
+        168430376
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168477758,
+    "sink_node": 168443928,
+    "delay_upper_bound_x": 1209,
+    "delay_upper_bound_y": 2004,
+    "delay_difference_upper_bound": 795,
+    "hop_count_upper_bound": 16,
+    "must_have_nodes_sets_x": [
+      [
+        168463480,
+        168433309,
+        168463482,
+        168440517
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168435943,
+        168430389,
+        168432303,
+        168432687
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168432756,
+        168428807,
+        168434264,
+        168463376
+      ],
+      [
+        168430083,
+        168436735,
+        168431884,
+        168430384
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463502,
+    "sink_node": 168463543,
+    "delay_upper_bound_x": 2253,
+    "delay_upper_bound_y": 2337,
+    "delay_difference_upper_bound": 84,
+    "hop_count_upper_bound": 12,
+    "must_have_nodes_sets_x": [
+      [
+        168463453,
+        168463391,
+        168433231,
+        168430377
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463417,
+        168463491,
+        168463519
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168481602,
+        168436251,
+        168436735,
+        168430376
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168432432,
+        168433296,
+        168463398,
+        168463518
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463391,
+    "sink_node": 168481042,
+    "delay_upper_bound_x": 2433,
+    "delay_upper_bound_y": 4791,
+    "delay_difference_upper_bound": 2358,
+    "hop_count_upper_bound": 36,
+    "must_have_nodes_sets_x": [
+      [
+        168430390,
+        168463595,
+        168429494,
+        168430375
+      ],
+      [
+        168430377,
+        168463520,
+        168444015,
+        168446558
+      ],
+      [
+        168430384,
+        168429841
+      ],
+      [
+        168463460,
+        168463394,
+        168444671,
+        168430376
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168430394,
+        168463527,
+        168463423,
+        168463398
+      ],
+      [
+        168447192,
+        168432621,
+        168480176
+      ],
+      [
+        168463379,
+        168437986,
+        168436052,
+        168438800
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168430381,
+        168430394,
+        168432968,
+        168430384
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168433022,
+        168444146,
+        168463376
+      ],
+      [
+        168463374,
+        168487389,
+        168477727,
+        168477648
+      ],
+      [
+        168463507,
+        168486031,
+        168463558,
+        168463550
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168430389,
+    "sink_node": 168463455,
+    "delay_upper_bound_x": 1455,
+    "delay_upper_bound_y": 2166,
+    "delay_difference_upper_bound": 711,
+    "hop_count_upper_bound": 14,
+    "must_have_nodes_sets_x": [],
+    "must_have_nodes_sets_y": [
+      [
+        168434623,
+        168463508,
+        168463415,
+        168437719
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168432153,
+        168433030,
+        168443928,
+        168433970
+      ],
+      [
+        168430377,
+        168428807,
+        168439291,
+        168430388
+      ]
+    ],
+    "must_have_nodes_lists_y": [],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168478539,
+    "sink_node": 168445836,
+    "delay_upper_bound_x": 2700,
+    "delay_upper_bound_y": 5511,
+    "delay_difference_upper_bound": 2811,
+    "hop_count_upper_bound": 32,
+    "must_have_nodes_sets_x": [
+      [
+        168463505,
+        168441056,
+        168463452,
+        168485360
+      ],
+      [
+        168463418,
+        168436387,
+        168463398,
+        168446564
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168435937,
+        168463378,
+        168433323,
+        168445259
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168432091,
+        168430384,
+        168463439,
+        168463489
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168447192,
+        168463373,
+        168437935,
+        168434130
+      ],
+      [
+        168463516,
+        168477764,
+        168444439,
+        168463541
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168432484,
+    "sink_node": 168447192,
+    "delay_upper_bound_x": 1479,
+    "delay_upper_bound_y": 2409,
+    "delay_difference_upper_bound": 930,
+    "hop_count_upper_bound": 18,
+    "must_have_nodes_sets_x": [
+      [
+        168463373,
+        168463464,
+        168463558,
+        168463513
+      ],
+      [
+        168463516,
+        168480476,
+        168436132,
+        168445242
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168435717,
+        168432272,
+        168463378,
+        168433171
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168429429,
+        168463568,
+        168463537,
+        168429888
+      ],
+      [
+        168436112,
+        168477727,
+        168463379,
+        168480176
+      ]
+    ],
+    "must_have_nodes_lists_y": [],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463451,
+    "sink_node": 168463518,
+    "delay_upper_bound_x": 1146,
+    "delay_upper_bound_y": 1221,
+    "delay_difference_upper_bound": 75,
+    "hop_count_upper_bound": 16,
+    "must_have_nodes_sets_x": [],
+    "must_have_nodes_sets_y": [
+      [
+        168463384,
+        168428810,
+        168463498,
+        168463519
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168430390,
+        168430387,
+        168431325,
+        168430396
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168441703,
+        168463452,
+        168438386,
+        168463379
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168430375,
+    "sink_node": 168445369,
+    "delay_upper_bound_x": 1140,
+    "delay_upper_bound_y": 1311,
+    "delay_difference_upper_bound": 171,
+    "hop_count_upper_bound": 14,
+    "must_have_nodes_sets_x": [
+      [
+        168481587,
+        168463532,
+        168463373,
+        168463374
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463379,
+        168486450,
+        168429843,
+        168436293
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168439576,
+        168436907,
+        168463538,
+        168436016
+      ],
+      [
+        168463506,
+        168487036,
+        168463498,
+        168433690
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168430394,
+    "sink_node": 168463372,
+    "delay_upper_bound_x": 2232,
+    "delay_upper_bound_y": 4350,
+    "delay_difference_upper_bound": 2118,
+    "hop_count_upper_bound": 32,
+    "must_have_nodes_sets_x": [
+      [
+        168463581,
+        168463516,
+        168463532,
+        168481377
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168440517,
+        168484245,
+        168430384,
+        168479287
+      ],
+      [
+        168463532,
+        168443046,
+        168430396
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168435945,
+        168437043,
+        168430378,
+        168430384
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168432434,
+        168430394,
+        168463504,
+        168463495
+      ],
+      [
+        168463373,
+        168441392,
+        168432302,
+        168436252
+      ],
+      [
+        168463480,
+        168477758,
+        168463529,
+        168432364
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168430387,
+    "sink_node": 168463490,
+    "delay_upper_bound_x": 1491,
+    "delay_upper_bound_y": 2160,
+    "delay_difference_upper_bound": 669,
+    "hop_count_upper_bound": 12,
+    "must_have_nodes_sets_x": [
+      [
+        168431960,
+        168433708,
+        168436907,
+        168430377
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463530,
+        168432091,
+        168463489,
+        168430377
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168485129,
+        168430384,
+        168431828
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463498,
+    "sink_node": 168444594,
+    "delay_upper_bound_x": 1296,
+    "delay_upper_bound_y": 2367,
+    "delay_difference_upper_bound": 1071,
+    "hop_count_upper_bound": 14,
+    "must_have_nodes_sets_x": [
+      [
+        168478487,
+        168463421,
+        168430376,
+        168485740
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168439902,
+        168478487,
+        168463504,
+        168463422
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168439556,
+        168481166,
+        168479586,
+        168430377
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168428811,
+        168486887,
+        168430214,
+        168481669
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168482801,
+    "sink_node": 168477776,
+    "delay_upper_bound_x": 1332,
+    "delay_upper_bound_y": 2094,
+    "delay_difference_upper_bound": 762,
+    "hop_count_upper_bound": 24,
+    "must_have_nodes_sets_x": [
+      [
+        168463523,
+        168463396,
+        168463564,
+        168463518
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463452,
+        168477753,
+        168447448,
+        168437239
+      ],
+      [
+        168463451,
+        168444615,
+        168430381,
+        168429690
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463512,
+        168432472,
+        168436174,
+        168463379
+      ],
+      [
+        168463516,
+        168441451,
+        168430377
+      ],
+      [
+        168430390,
+        168430381,
+        168463467,
+        168432275
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463550,
+        168479537,
+        168446540,
+        168433140
+      ],
+      [
+        168483514,
+        168446019,
+        168477648,
+        168477727
+      ],
+      [
+        168463525,
+        168463373,
+        168429938,
+        168429408
+      ],
+      [
+        168431906,
+        168440460,
+        168432472,
+        168463379
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168442111,
+    "sink_node": 168463489,
+    "delay_upper_bound_x": 642,
+    "delay_upper_bound_y": 1254,
+    "delay_difference_upper_bound": 612,
+    "hop_count_upper_bound": 12,
+    "must_have_nodes_sets_x": [
+      [
+        168463452,
+        168440807,
+        168486693,
+        168436053
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463416,
+        168463515,
+        168430376,
+        168463518
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168432086,
+        168463463,
+        168430384,
+        168446172
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168430377,
+        168432331,
+        168433395,
+        168430002
+      ],
+      [
+        168431828,
+        168430829,
+        168435360,
+        168436132
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168435162,
+    "sink_node": 168477748,
+    "delay_upper_bound_x": 1554,
+    "delay_upper_bound_y": 2541,
+    "delay_difference_upper_bound": 987,
+    "hop_count_upper_bound": 16,
+    "must_have_nodes_sets_x": [
+      [
+        168463412,
+        168430377,
+        168432378,
+        168432039
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168441147,
+        168463394,
+        168433742,
+        168435268
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168482342,
+        168463381,
+        168478874,
+        168463460
+      ],
+      [
+        168463417,
+        168436174,
+        168463379,
+        168433115
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463373,
+    "sink_node": 168477754,
+    "delay_upper_bound_x": 1272,
+    "delay_upper_bound_y": 2103,
+    "delay_difference_upper_bound": 831,
+    "hop_count_upper_bound": 24,
+    "must_have_nodes_sets_x": [
+      [
+        168463516,
+        168430384,
+        168463532,
+        168463379
+      ],
+      [
+        168430377,
+        168429889,
+        168431537,
+        168432486
+      ],
+      [
+        168463523,
+        168463543,
+        168463590
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463515,
+        168463421,
+        168463514,
+        168432204
+      ],
+      [
+        168463379,
+        168442013,
+        168446540,
+        168433487
+      ],
+      [
+        168463406,
+        168447366,
+        168432089
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168485372,
+        168463500,
+        168432708,
+        168436174
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463460,
+        168484095,
+        168463452,
+        168463513
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168482935,
+    "sink_node": 168463391,
+    "delay_upper_bound_x": 3249,
+    "delay_upper_bound_y": 5079,
+    "delay_difference_upper_bound": 1830,
+    "hop_count_upper_bound": 34,
+    "must_have_nodes_sets_x": [
+      [
+        168430382,
+        168429408,
+        168463467,
+        168432382
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168440111,
+        168433507,
+        168463518
+      ],
+      [
+        168463397,
+        168479537,
+        168433540,
+        168463413
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168436171,
+        168463564,
+        168463379,
+        168432049
+      ],
+      [
+        168443956,
+        168481704,
+        168430388,
+        168436117
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463519,
+        168430379,
+        168436907
+      ],
+      [
+        168429572,
+        168432732,
+        168463504,
+        168433095
+      ],
+      [
+        168463420,
+        168436122,
+        168463500,
+        168436174
+      ],
+      [
+        168443423,
+        168463375,
+        168433022,
+        168443537
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168479000,
+    "sink_node": 168463543,
+    "delay_upper_bound_x": 3045,
+    "delay_upper_bound_y": 8634,
+    "delay_difference_upper_bound": 5589,
+    "hop_count_upper_bound": 24,
+    "must_have_nodes_sets_x": [
+      [
+        168430381,
+        168430388,
+        168429391,
+        168429430
+      ],
+      [
+        168463504,
+        168429841,
+        168432047,
+        168432831
+      ],
+      [
+        168463518,
+        168463508,
+        168463418
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168441392,
+        168433350,
+        168432686,
+        168463396
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168430390,
+        168446212,
+        168463449,
+        168446564
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168430392,
+        168430277,
+        168463379,
+        168433182
+      ],
+      [
+        168436111,
+        168432257,
+        168463564,
+        168430377
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168428982,
+    "sink_node": 168430387,
+    "delay_upper_bound_x": 3120,
+    "delay_upper_bound_y": 4680,
+    "delay_difference_upper_bound": 1560,
+    "hop_count_upper_bound": 24,
+    "must_have_nodes_sets_x": [
+      [
+        168463499,
+        168432360,
+        168430392,
+        168436016
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168442028,
+        168429889,
+        168463411,
+        168430391
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463500,
+        168432269,
+        168433231,
+        168463503
+      ],
+      [
+        168463493,
+        168463522,
+        168428809,
+        168463553
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463368,
+        168432192,
+        168428817,
+        168463449
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463461,
+    "sink_node": 168441584,
+    "delay_upper_bound_x": 1743,
+    "delay_upper_bound_y": 3078,
+    "delay_difference_upper_bound": 1335,
+    "hop_count_upper_bound": 14,
+    "must_have_nodes_sets_x": [
+      [
+        168441148,
+        168463373,
+        168433648,
+        168430375
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463460,
+        168430384,
+        168433343,
+        168437239
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168481843,
+        168429613,
+        168463519,
+        168463538
+      ],
+      [
+        168446207,
+        168432946,
+        168463529,
+        168463379
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463386,
+        168463399,
+        168463507,
+        168463515
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168444722,
+    "sink_node": 168463507,
+    "delay_upper_bound_x": 3111,
+    "delay_upper_bound_y": 3696,
+    "delay_difference_upper_bound": 585,
+    "hop_count_upper_bound": 38,
+    "must_have_nodes_sets_x": [
+      [
+        168487297,
+        168430386,
+        168463396
+      ],
+      [
+        168428807,
+        168430039,
+        168432360,
+        168463467
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168433862,
+        168430379,
+        168463449,
+        168463413
+      ],
+      [
+        168463394,
+        168446369,
+        168463529,
+        168434840
+      ],
+      [
+        168436101,
+        168443498,
+        168442336
+      ],
+      [
+        168463523,
+        168430382,
+        168463579,
+        168463379
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463512,
+        168446759,
+        168463541,
+        168463495
+      ],
+      [
+        168432270,
+        168444735,
+        168432309,
+        168441071
+      ],
+      [
+        168428811,
+        168441148,
+        168430214,
+        168432663
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168430385,
+        168463394,
+        168429776,
+        168429888
+      ],
+      [
+        168463587,
+        168441451,
+        168431828
+      ],
+      [
+        168463423,
+        168430384,
+        168432968,
+        168463515
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168428813,
+    "sink_node": 168479690,
+    "delay_upper_bound_x": 2502,
+    "delay_upper_bound_y": 17973,
+    "delay_difference_upper_bound": 15471,
+    "hop_count_upper_bound": 24,
+    "must_have_nodes_sets_x": [
+      [
+        168463538,
+        168436907,
+        168436946,
+        168463396
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168430394,
+        168432554,
+        168429408,
+        168463503
+      ],
+      [
+        168463398,
+        168463550,
+        168433540,
+        168480074
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463417,
+        168463554,
+        168463398,
+        168438800
+      ]
+    ],
+    "must_have_nodes_lists_y": [],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463525,
+    "sink_node": 168432663,
+    "delay_upper_bound_x": 2595,
+    "delay_upper_bound_y": 3474,
+    "delay_difference_upper_bound": 879,
+    "hop_count_upper_bound": 26,
+    "must_have_nodes_sets_x": [
+      [
+        168463460,
+        168463373,
+        168487036,
+        168430376
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168483137,
+        168486236,
+        168479315,
+        168437082
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168441147,
+        168432946,
+        168430384,
+        168463522
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463546,
+        168463396,
+        168436174,
+        168432486
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463413,
+    "sink_node": 168463537,
+    "delay_upper_bound_x": 1716,
+    "delay_upper_bound_y": 5190,
+    "delay_difference_upper_bound": 3474,
+    "hop_count_upper_bound": 32,
+    "must_have_nodes_sets_x": [
+      [
+        168463378,
+        168463522,
+        168433690,
+        168435214
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168485893,
+        168430375,
+        168463396
+      ],
+      [
+        168428810,
+        168429690,
+        168463409,
+        168463483
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168463405,
+        168435217,
+        168435624
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463493,
+    "sink_node": 168463423,
+    "delay_upper_bound_x": 3483,
+    "delay_upper_bound_y": 4719,
+    "delay_difference_upper_bound": 1236,
+    "hop_count_upper_bound": 36,
+    "must_have_nodes_sets_x": [
+      [
+        168485920,
+        168463423,
+        168481704,
+        168432506
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463501,
+        168463375,
+        168463529,
+        168463460
+      ],
+      [
+        168432756,
+        168447093,
+        168463564
+      ],
+      [
+        168485920,
+        168436096,
+        168432506,
+        168463396
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168436149,
+        168463416,
+        168433350,
+        168447017
+      ],
+      [
+        168432641,
+        168432329,
+        168432527,
+        168429691
+      ],
+      [
+        168463493,
+        168428810,
+        168463571,
+        168444903
+      ],
+      [
+        168432629,
+        168463405,
+        168437771,
+        168430377
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168445975,
+        168442111,
+        168436372,
+        168463515
+      ],
+      [
+        168432636,
+        168430379,
+        168430396,
+        168463449
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463504,
+    "sink_node": 168463376,
+    "delay_upper_bound_x": 786,
+    "delay_upper_bound_y": 1245,
+    "delay_difference_upper_bound": 459,
+    "hop_count_upper_bound": 12,
+    "must_have_nodes_sets_x": [
+      [
+        168430375,
+        168463522,
+        168433540,
+        168433095
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463374,
+        168463600,
+        168463415,
+        168445369
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463384,
+        168485499,
+        168463378,
+        168463379
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168446718,
+        168432621,
+        168447192,
+        168436280
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463508,
+    "sink_node": 168428811,
+    "delay_upper_bound_x": 2838,
+    "delay_upper_bound_y": 7080,
+    "delay_difference_upper_bound": 4242,
+    "hop_count_upper_bound": 52,
+    "must_have_nodes_sets_x": [
+      [
+        168437029,
+        168446952,
+        168446342,
+        168433140
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168436105,
+        168436043,
+        168463385,
+        168444540
+      ],
+      [
+        168463512,
+        168463496,
+        168463569,
+        168446172
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168430782,
+        168463537,
+        168433489,
+        168463396
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168443643,
+        168481843,
+        168445131,
+        168463538
+      ],
+      [
+        168463420,
+        168432272,
+        168463373,
+        168433340
+      ],
+      [
+        168463508,
+        168463516,
+        168440764,
+        168479279
+      ],
+      [
+        168445070,
+        168484245,
+        168435996,
+        168463372
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168435162,
+    "sink_node": 168463581,
+    "delay_upper_bound_x": 2082,
+    "delay_upper_bound_y": 3606,
+    "delay_difference_upper_bound": 1524,
+    "hop_count_upper_bound": 34,
+    "must_have_nodes_sets_x": [
+      [
+        168446172,
+        168463583,
+        168436174,
+        168432306
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168443582,
+        168442111,
+        168463515,
+        168430376
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168436089,
+        168432374,
+        168463516,
+        168432211
+      ],
+      [
+        168463499,
+        168463477,
+        168463373,
+        168445369
+      ],
+      [
+        168463532,
+        168463550,
+        168441451,
+        168463396
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463386,
+        168463423,
+        168463416,
+        168463522
+      ],
+      [
+        168463583,
+        168463451,
+        168430829,
+        168436174
+      ],
+      [
+        168463530,
+        168463394,
+        168432091,
+        168432756
+      ],
+      [
+        168463377,
+        168463529,
+        168433648,
+        168430377
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168430393,
+    "sink_node": 168463418,
+    "delay_upper_bound_x": 2178,
+    "delay_upper_bound_y": 6522,
+    "delay_difference_upper_bound": 4344,
+    "hop_count_upper_bound": 50,
+    "must_have_nodes_sets_x": [
+      [
+        168432086,
+        168430381,
+        168463522,
+        168432321
+      ],
+      [
+        168463523,
+        168463574,
+        168463564,
+        168463379
+      ],
+      [
+        168463396,
+        168443157,
+        168432473,
+        168430002
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168433526,
+        168433219,
+        168477748,
+        168443928
+      ],
+      [
+        168443154,
+        168432276,
+        168441728,
+        168434890
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168438114,
+        168430837,
+        168444034,
+        168430377
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168431906,
+        168429329,
+        168430394,
+        168432049
+      ],
+      [
+        168463417,
+        168433835,
+        168463416,
+        168433489
+      ],
+      [
+        168463428,
+        168463421,
+        168433004,
+        168446558
+      ],
+      [
+        168443624,
+        168463478,
+        168433165,
+        168445532
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463523,
+    "sink_node": 168446369,
+    "delay_upper_bound_x": 1821,
+    "delay_upper_bound_y": 3147,
+    "delay_difference_upper_bound": 1326,
+    "hop_count_upper_bound": 36,
+    "must_have_nodes_sets_x": [
+      [
+        168463532,
+        168463495,
+        168428810,
+        168430375
+      ],
+      [
+        168430376,
+        168433599,
+        168438846,
+        168432475
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463460,
+        168463373,
+        168433340,
+        168463513
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168433543,
+        168463519,
+        168463522
+      ]
+    ],
+    "must_have_nodes_lists_y": [],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463480,
+    "sink_node": 168463517,
+    "delay_upper_bound_x": 1248,
+    "delay_upper_bound_y": 1746,
+    "delay_difference_upper_bound": 498,
+    "hop_count_upper_bound": 22,
+    "must_have_nodes_sets_x": [
+      [
+        168479540,
+        168463532,
+        168441451,
+        168463553
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463386,
+        168463406,
+        168432968,
+        168444903
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168458504,
+        168430388,
+        168463483,
+        168430389
+      ],
+      [
+        168432329,
+        168432480,
+        168463500,
+        168433231
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463375,
+        168441061,
+        168434770,
+        168463396
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463554,
+    "sink_node": 168479000,
+    "delay_upper_bound_x": 1932,
+    "delay_upper_bound_y": 3081,
+    "delay_difference_upper_bound": 1149,
+    "hop_count_upper_bound": 20,
+    "must_have_nodes_sets_x": [
+      [
+        168440045,
+        168433427,
+        168436389,
+        168463379
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168431186,
+        168429494,
+        168430606,
+        168430388
+      ],
+      [
+        168463497,
+        168428810,
+        168463430
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168430002,
+        168463373,
+        168463485,
+        168430380
+      ],
+      [
+        168432590,
+        168432374,
+        168436137,
+        168445369
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463463,
+        168433143,
+        168463391,
+        168432636
+      ],
+      [
+        168435268,
+        168444538,
+        168446558,
+        168463396
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168442111,
+    "sink_node": 168428813,
+    "delay_upper_bound_x": 1698,
+    "delay_upper_bound_y": 3219,
+    "delay_difference_upper_bound": 1521,
+    "hop_count_upper_bound": 26,
+    "must_have_nodes_sets_x": [
+      [
+        168463490,
+        168481526,
+        168432781,
+        168463396
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463460,
+        168463502,
+        168436174,
+        168446172
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168463452,
+        168440807,
+        168463451,
+        168444034
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168482342,
+    "sink_node": 168430388,
+    "delay_upper_bound_x": 3621,
+    "delay_upper_bound_y": 4953,
+    "delay_difference_upper_bound": 1332,
+    "hop_count_upper_bound": 42,
+    "must_have_nodes_sets_x": [
+      [
+        168428810,
+        168430214,
+        168431886,
+        168432275
+      ],
+      [
+        168430376,
+        168435793,
+        168477759,
+        168436380
+      ],
+      [
+        168463399,
+        168463528,
+        168463497,
+        168463516
+      ],
+      [
+        168463491,
+        168443582,
+        168439285,
+        168430384
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463394,
+        168463379,
+        168433261,
+        168463502
+      ],
+      [
+        168442111,
+        168438386,
+        168442336,
+        168486693
+      ],
+      [
+        168436101,
+        168443498,
+        168433367
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168432629,
+        168437809,
+        168433030,
+        168435624
+      ],
+      [
+        168463405,
+        168485893,
+        168463514,
+        168480074
+      ],
+      [
+        168463399,
+        168432506,
+        168463507,
+        168446564
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463451,
+        168432049,
+        168443942,
+        168463396
+      ],
+      [
+        168428811,
+        168430245,
+        168477754,
+        168431828
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463461,
+    "sink_node": 168463560,
+    "delay_upper_bound_x": 3867,
+    "delay_upper_bound_y": 6588,
+    "delay_difference_upper_bound": 2721,
+    "hop_count_upper_bound": 24,
+    "must_have_nodes_sets_x": [
+      [
+        168463523,
+        168463587,
+        168463581,
+        168463580
+      ],
+      [
+        168430375,
+        168477748,
+        168443835,
+        168433095
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463417,
+        168463497,
+        168436402,
+        168445910
+      ],
+      [
+        168463396,
+        168434167,
+        168479540,
+        168431960
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168433562,
+        168463574,
+        168463489
+      ],
+      [
+        168463386,
+        168463522,
+        168431325,
+        168463558
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168428807,
+        168432554,
+        168431324,
+        168432896
+      ],
+      [
+        168433057,
+        168432309,
+        168430376,
+        168438476
+      ],
+      [
+        168463480,
+        168430381,
+        168432732,
+        168430039
+      ],
+      [
+        168478413,
+        168479280,
+        168438193,
+        168441071
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168443157,
+    "sink_node": 168463484,
+    "delay_upper_bound_x": 3513,
+    "delay_upper_bound_y": 6663,
+    "delay_difference_upper_bound": 3150,
+    "hop_count_upper_bound": 26,
+    "must_have_nodes_sets_x": [
+      [
+        168440045,
+        168463379,
+        168433690,
+        168486450
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168482342,
+        168463463,
+        168430384,
+        168433115
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168433202,
+        168441451,
+        168430385,
+        168431828
+      ],
+      [
+        168463377,
+        168463381,
+        168463439,
+        168433395
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168432981,
+        168432555,
+        168432755,
+        168430376
+      ],
+      [
+        168443734,
+        168436363,
+        168432197,
+        168441278
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168485186,
+    "sink_node": 168428817,
+    "delay_upper_bound_x": 3495,
+    "delay_upper_bound_y": 3708,
+    "delay_difference_upper_bound": 213,
+    "hop_count_upper_bound": 26,
+    "must_have_nodes_sets_x": [
+      [
+        168463374,
+        168433234,
+        168463558,
+        168432707
+      ],
+      [
+        168430377,
+        168434168,
+        168429494,
+        168431537
+      ],
+      [
+        168430375,
+        168434622,
+        168432211,
+        168479690
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168428811,
+        168433182,
+        168463373,
+        168431420
+      ],
+      [
+        168463497,
+        168430276,
+        168463558,
+        168430389
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463498,
+        168432269,
+        168463379,
+        168435937
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168429429,
+        168463550,
+        168463421,
+        168463541
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463560,
+    "sink_node": 168477776,
+    "delay_upper_bound_x": 2307,
+    "delay_upper_bound_y": 5523,
+    "delay_difference_upper_bound": 3216,
+    "hop_count_upper_bound": 26,
+    "must_have_nodes_sets_x": [
+      [
+        168463374,
+        168487036,
+        168463460,
+        168463378
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168432329,
+        168433321,
+        168463378,
+        168436377
+      ],
+      [
+        168463379,
+        168463529,
+        168463523,
+        168432991
+      ],
+      [
+        168463498,
+        168446172,
+        168463492
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168430377,
+        168436343,
+        168436016
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463530,
+        168463520,
+        168430384,
+        168463538
+      ],
+      [
+        168436293,
+        168436171,
+        168463498,
+        168463448
+      ],
+      [
+        168445842,
+        168447219,
+        168463376,
+        168432603
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168477723,
+    "sink_node": 168482801,
+    "delay_upper_bound_x": 1197,
+    "delay_upper_bound_y": 3678,
+    "delay_difference_upper_bound": 2481,
+    "hop_count_upper_bound": 26,
+    "must_have_nodes_sets_x": [
+      [
+        168439462,
+        168430379,
+        168463485,
+        168463396
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168446600,
+        168430384,
+        168463463,
+        168446564
+      ],
+      [
+        168463428,
+        168463416,
+        168485893,
+        168463522
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168432133,
+        168463504,
+        168432687,
+        168463517
+      ],
+      [
+        168463374,
+        168444545,
+        168463498,
+        168432999
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168436116,
+        168437222,
+        168463422,
+        168430377
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168444906,
+    "sink_node": 168463503,
+    "delay_upper_bound_x": 3159,
+    "delay_upper_bound_y": 3021,
+    "delay_difference_upper_bound": 138,
+    "hop_count_upper_bound": 24,
+    "must_have_nodes_sets_x": [
+      [
+        168430377,
+        168432781,
+        168447448,
+        168480803
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168431960,
+        168436105,
+        168463522,
+        168463396
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168431186,
+        168463434,
+        168432732,
+        168428811
+      ],
+      [
+        168463512,
+        168463379,
+        168430384,
+        168430376
+      ],
+      [
+        168463460,
+        168443106,
+        168463502,
+        168463518
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168432675,
+        168463497,
+        168432480,
+        168428813
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168477754,
+    "sink_node": 168463540,
+    "delay_upper_bound_x": 3129,
+    "delay_upper_bound_y": 5436,
+    "delay_difference_upper_bound": 2307,
+    "hop_count_upper_bound": 44,
+    "must_have_nodes_sets_x": [
+      [
+        168463460,
+        168441056,
+        168463373,
+        168463378
+      ],
+      [
+        168430384,
+        168463459,
+        168485699
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463451,
+        168432831,
+        168444891
+      ],
+      [
+        168442111,
+        168443498,
+        168445975,
+        168432696
+      ],
+      [
+        168463518,
+        168463554,
+        168430602,
+        168430376
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168438821,
+        168432181,
+        168444442,
+        168430377
+      ],
+      [
+        168435717,
+        168433408,
+        168430384,
+        168435924
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463406,
+        168463423,
+        168433092,
+        168430375
+      ],
+      [
+        168441981,
+        168478539,
+        168433807
+      ],
+      [
+        168478175,
+        168439274,
+        168479889,
+        168432569
+      ],
+      [
+        168430390,
+        168445260,
+        168438668,
+        168433562
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168444432,
+    "sink_node": 168463379,
+    "delay_upper_bound_x": 2613,
+    "delay_upper_bound_y": 3888,
+    "delay_difference_upper_bound": 1275,
+    "hop_count_upper_bound": 32,
+    "must_have_nodes_sets_x": [
+      [
+        168463414,
+        168432496,
+        168442092,
+        168430376
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168430390,
+        168432706,
+        168431324,
+        168432302
+      ],
+      [
+        168463451,
+        168430606,
+        168430384,
+        168431828
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168430243,
+        168463396,
+        168433231,
+        168430380
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463499,
+    "sink_node": 168463529,
+    "delay_upper_bound_x": 1515,
+    "delay_upper_bound_y": 4671,
+    "delay_difference_upper_bound": 3156,
+    "hop_count_upper_bound": 24,
+    "must_have_nodes_sets_x": [
+      [
+        168430392,
+        168431325,
+        168463379,
+        168431828
+      ],
+      [
+        168463523,
+        168463587,
+        168463581
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168430828,
+        168477553,
+        168437719,
+        168430376
+      ],
+      [
+        168463422,
+        168436019,
+        168447365
+      ],
+      [
+        168428811,
+        168431373,
+        168480138,
+        168432527
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463501,
+        168463492,
+        168430376,
+        168430375
+      ],
+      [
+        168431186,
+        168481273,
+        168430243,
+        168430384
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463480,
+        168463396,
+        168482414,
+        168429429
+      ],
+      [
+        168463516,
+        168463399,
+        168463428,
+        168435624
+      ],
+      [
+        168463501,
+        168428810,
+        168463529,
+        168463538
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168432663,
+    "sink_node": 168481969,
+    "delay_upper_bound_x": 1014,
+    "delay_upper_bound_y": 1092,
+    "delay_difference_upper_bound": 78,
+    "hop_count_upper_bound": 12,
+    "must_have_nodes_sets_x": [
+      [
+        168430379,
+        168442391,
+        168431536,
+        168430395
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463505,
+        168442900,
+        168436174,
+        168432725
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168428811,
+        168429329,
+        168429613,
+        168431324
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463386,
+        168444906,
+        168432968,
+        168463541
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168479280,
+    "sink_node": 168463560,
+    "delay_upper_bound_x": 1845,
+    "delay_upper_bound_y": 5976,
+    "delay_difference_upper_bound": 4131,
+    "hop_count_upper_bound": 20,
+    "must_have_nodes_sets_x": [
+      [
+        168430377,
+        168463574,
+        168463523,
+        168463587
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168432329,
+        168430378,
+        168430381,
+        168432756
+      ],
+      [
+        168430376,
+        168436111,
+        168437007,
+        168432133
+      ],
+      [
+        168463520,
+        168430383,
+        168436907,
+        168430395
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168428811,
+        168444906,
+        168485813,
+        168463593
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168428813,
+        168463520,
+        168432173,
+        168430039
+      ],
+      [
+        168463431,
+        168436363,
+        168480074,
+        168463497
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463405,
+    "sink_node": 168444432,
+    "delay_upper_bound_x": 5148,
+    "delay_upper_bound_y": 3288,
+    "delay_difference_upper_bound": 1860,
+    "hop_count_upper_bound": 34,
+    "must_have_nodes_sets_x": [
+      [
+        168433862,
+        168433191,
+        168463413,
+        168436026
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168482978,
+        168463422,
+        168463418
+      ],
+      [
+        168446558,
+        168463424,
+        168463497,
+        168446564
+      ],
+      [
+        168463515,
+        168463421,
+        168463507,
+        168430376
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168485198,
+        168432314,
+        168437460,
+        168445473
+      ],
+      [
+        168463368,
+        168484475,
+        168463476,
+        168432306
+      ],
+      [
+        168431828,
+        168428807,
+        168477323,
+        168432476
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463528,
+        168463428,
+        168482055,
+        168436330
+      ],
+      [
+        168443624,
+        168445532,
+        168478986,
+        168434364
+      ],
+      [
+        168434005,
+        168433165,
+        168463396
+      ],
+      [
+        168463504,
+        168432968,
+        168463415,
+        168446558
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168435162,
+    "sink_node": 168447068,
+    "delay_upper_bound_x": 1800,
+    "delay_upper_bound_y": 5085,
+    "delay_difference_upper_bound": 3285,
+    "hop_count_upper_bound": 14,
+    "must_have_nodes_sets_x": [
+      [
+        168463381,
+        168443201,
+        168432197,
+        168430377
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463484,
+        168432612,
+        168463518
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168430384,
+        168436051,
+        168436363,
+        168433115
+      ],
+      [
+        168463488,
+        168463439,
+        168435214,
+        168432306
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168447192,
+    "sink_node": 168463455,
+    "delay_upper_bound_x": 2412,
+    "delay_upper_bound_y": 6390,
+    "delay_difference_upper_bound": 3978,
+    "hop_count_upper_bound": 56,
+    "must_have_nodes_sets_x": [
+      [
+        168443582,
+        168432519,
+        168463491,
+        168480074
+      ],
+      [
+        168444906,
+        168440414,
+        168432278,
+        168432663
+      ],
+      [
+        168463504,
+        168429421,
+        168463428,
+        168432687
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168432629,
+        168477754,
+        168443928,
+        168477825
+      ],
+      [
+        168430384,
+        168463553,
+        168437719,
+        168430375
+      ],
+      [
+        168463423,
+        168463421,
+        168479537,
+        168463517
+      ],
+      [
+        168463405,
+        168447366,
+        168446564
+      ],
+      [
+        168463406,
+        168443582,
+        168463516
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463386,
+        168463525,
+        168479537,
+        168433540
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168432339,
+        168431960,
+        168428810,
+        168429430
+      ],
+      [
+        168429557,
+        168463400,
+        168430147,
+        168430389
+      ],
+      [
+        168430378,
+        168431886,
+        168463451,
+        168436016
+      ],
+      [
+        168477752,
+        168433294,
+        168479433,
+        168479690
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463482,
+    "sink_node": 168479280,
+    "delay_upper_bound_x": 999,
+    "delay_upper_bound_y": 1095,
+    "delay_difference_upper_bound": 96,
+    "hop_count_upper_bound": 10,
+    "must_have_nodes_sets_x": [
+      [
+        168432135,
+        168477754,
+        168433202,
+        168430377
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168430245,
+        168463520,
+        168430384,
+        168485129
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463397,
+    "sink_node": 168436174,
+    "delay_upper_bound_x": 1110,
+    "delay_upper_bound_y": 1833,
+    "delay_difference_upper_bound": 723,
+    "hop_count_upper_bound": 18,
+    "must_have_nodes_sets_x": [
+      [
+        168485536,
+        168463504,
+        168429938,
+        168463372
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463415,
+        168479307,
+        168463491,
+        168477527
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168446436,
+        168463391,
+        168444604,
+        168430377
+      ],
+      [
+        168444432,
+        168463564,
+        168463489,
+        168463523
+      ],
+      [
+        168463424,
+        168430277,
+        168463522,
+        168432896
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168444645,
+        168463398,
+        168437719,
+        168463418
+      ],
+      [
+        168463417,
+        168463374,
+        168437935,
+        168432687
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168481602,
+    "sink_node": 168445259,
+    "delay_upper_bound_x": 2484,
+    "delay_upper_bound_y": 3801,
+    "delay_difference_upper_bound": 1317,
+    "hop_count_upper_bound": 22,
+    "must_have_nodes_sets_x": [
+      [
+        168429429,
+        168463495,
+        168445299,
+        168431420
+      ],
+      [
+        168463504,
+        168478028,
+        168481546,
+        168441451
+      ],
+      [
+        168432603,
+        168437986,
+        168463376,
+        168447437
+      ],
+      [
+        168444722,
+        168433898,
+        168433484,
+        168432349
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168430383,
+        168463497,
+        168463373,
+        168463522
+      ],
+      [
+        168463494,
+        168436045,
+        168463421
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168463414,
+        168463497,
+        168463416,
+        168446019
+      ],
+      [
+        168446369,
+        168433663,
+        168444722,
+        168463467
+      ],
+      [
+        168463394,
+        168430395,
+        168432641,
+        168463513
+      ],
+      [
+        168463501,
+        168463381,
+        168441309,
+        168442055
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168443582,
+        168463536,
+        168463417,
+        168445120
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168477753,
+    "sink_node": 168463428,
+    "delay_upper_bound_x": 2739,
+    "delay_upper_bound_y": 3237,
+    "delay_difference_upper_bound": 498,
+    "hop_count_upper_bound": 28,
+    "must_have_nodes_sets_x": [
+      [
+        168429841,
+        168428807,
+        168432047,
+        168429408
+      ],
+      [
+        168430384,
+        168481670,
+        168463524,
+        168432896
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168432329,
+        168443426,
+        168463500,
+        168463492
+      ],
+      [
+        168463415,
+        168463508,
+        168433489,
+        168463515
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168433455,
+        168436130,
+        168433350,
+        168447017
+      ],
+      [
+        168432771,
+        168435616,
+        168444533,
+        168430389
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168445765,
+    "sink_node": 168479690,
+    "delay_upper_bound_x": 2124,
+    "delay_upper_bound_y": 2568,
+    "delay_difference_upper_bound": 444,
+    "hop_count_upper_bound": 12,
+    "must_have_nodes_sets_x": [
+      [
+        168429841,
+        168463497,
+        168463596,
+        168463537
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168443582,
+        168433455,
+        168463416,
+        168438800
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168435789,
+        168432781,
+        168430378,
+        168430395
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168463501,
+        168463381,
+        168463492,
+        168463420
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463573,
+    "sink_node": 168463378,
+    "delay_upper_bound_x": 20388,
+    "delay_upper_bound_y": 3723,
+    "delay_difference_upper_bound": 16665,
+    "hop_count_upper_bound": 26,
+    "must_have_nodes_sets_x": [
+      [
+        168430377,
+        168447075,
+        168442412,
+        168432486
+      ],
+      [
+        168478175,
+        168434622,
+        168436043
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463460,
+        168436174,
+        168442759,
+        168486450
+      ],
+      [
+        168463560,
+        168463512,
+        168438069,
+        168463396
+      ],
+      [
+        168447192,
+        168436382,
+        168447437,
+        168430376
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168430392,
+        168441284,
+        168463538,
+        168430386
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168447192,
+        168432312,
+        168433022,
+        168445369
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168479889,
+    "sink_node": 168463543,
+    "delay_upper_bound_x": 1566,
+    "delay_upper_bound_y": 1893,
+    "delay_difference_upper_bound": 327,
+    "hop_count_upper_bound": 10,
+    "must_have_nodes_sets_x": [],
+    "must_have_nodes_sets_y": [
+      [
+        168432362,
+        168432321,
+        168463377,
+        168433667
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168432997,
+        168463543,
+        168463522,
+        168463489
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168446541,
+    "sink_node": 168443471,
+    "delay_upper_bound_x": 2604,
+    "delay_upper_bound_y": 4041,
+    "delay_difference_upper_bound": 1437,
+    "hop_count_upper_bound": 28,
+    "must_have_nodes_sets_x": [
+      [
+        168429421,
+        168432893,
+        168463411,
+        168430390
+      ],
+      [
+        168463372,
+        168433202,
+        168432047,
+        168429408
+      ],
+      [
+        168435548,
+        168433090,
+        168463434,
+        168433164
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463455,
+        168463391,
+        168463414,
+        168433367
+      ],
+      [
+        168463495,
+        168463560,
+        168430090,
+        168428982
+      ],
+      [
+        168463522,
+        168463525,
+        168463520,
+        168463597
+      ],
+      [
+        168463515,
+        168463508,
+        168463514
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168436154,
+        168484245,
+        168439825
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168430382,
+        168463583,
+        168463451,
+        168430385
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463416,
+    "sink_node": 168463405,
+    "delay_upper_bound_x": 2226,
+    "delay_upper_bound_y": 2853,
+    "delay_difference_upper_bound": 627,
+    "hop_count_upper_bound": 20,
+    "must_have_nodes_sets_x": [
+      [
+        168428811,
+        168463431,
+        168441125,
+        168428810
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463386,
+        168463494,
+        168463406,
+        168480074
+      ],
+      [
+        168430376,
+        168437242,
+        168436035,
+        168445470
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168463417,
+        168432272,
+        168463422,
+        168446564
+      ],
+      [
+        168429889,
+        168428809,
+        168435924,
+        168463379
+      ],
+      [
+        168484598,
+        168437935,
+        168435214,
+        168430376
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168430396,
+    "sink_node": 168430381,
+    "delay_upper_bound_x": 4083,
+    "delay_upper_bound_y": 4986,
+    "delay_difference_upper_bound": 903,
+    "hop_count_upper_bound": 40,
+    "must_have_nodes_sets_x": [
+      [
+        168463497,
+        168486031,
+        168438069,
+        168430375
+      ],
+      [
+        168430384,
+        168463524,
+        168444722,
+        168463553
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168428807,
+        168463504,
+        168463553,
+        168432039
+      ]
+    ],
+    "must_have_nodes_lists_x": [
+      [
+        168430385,
+        168482801,
+        168436156,
+        168430376
+      ],
+      [
+        168463516,
+        168463596,
+        168430396,
+        168463569
+      ]
+    ],
+    "must_have_nodes_lists_y": [
+      [
+        168428810,
+        168430214,
+        168428982,
+        168432275
+      ],
+      [
+        168442025,
+        168445836,
+        168463421,
+        168442058
+      ],
+      [
+        168442942,
+        168463375,
+        168479280,
+        168428811
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  },
+  {
+    "type": "two_paths",
+    "source_node": 168463429,
+    "sink_node": 168463530,
+    "delay_upper_bound_x": 3291,
+    "delay_upper_bound_y": 4524,
+    "delay_difference_upper_bound": 1233,
+    "hop_count_upper_bound": 18,
+    "must_have_nodes_sets_x": [
+      [
+        168463519,
+        168436907,
+        168463372,
+        168463555
+      ]
+    ],
+    "must_have_nodes_sets_y": [
+      [
+        168463522,
+        168432896,
+        168429843,
+        168463513
+      ],
+      [
+        168463420,
+        168463374,
+        168463492,
+        168433395
+      ],
+      [
+        168463376,
+        168463497,
+        168433648,
+        168463499
+      ]
+    ],
+    "must_have_nodes_lists_x": [],
+    "must_have_nodes_lists_y": [
+      [
+        168432329,
+        168463420,
+        168463439,
+        168430376
+      ],
+      [
+        168441777,
+        168463379,
+        168432703,
+        168479309
+      ],
+      [
+        168463501,
+        168463498,
+        168463460,
+        168463540
+      ],
+      [
+        168437784,
+        168436293,
+        168463581,
+        168463580
+      ]
+    ],
+    "must_have_nodes_ex_sets_x": [],
+    "must_have_nodes_ex_sets_y": [],
+    "srlg_mode": 1
+  }
+]

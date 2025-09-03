@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/sasha/Desktop/programming/huawei/build",
+  "command": "/usr/bin/clang++-18   -g -std=gnu++17 -o CMakeFiles/MyExecutable.dir/main.cpp.o -c /home/sasha/Desktop/programming/huawei/main.cpp",
+  "file": "/home/sasha/Desktop/programming/huawei/main.cpp",
+  "output": "CMakeFiles/MyExecutable.dir/main.cpp.o"
+}
+]

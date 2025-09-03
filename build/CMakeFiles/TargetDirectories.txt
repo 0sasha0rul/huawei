@@ -1,0 +1,3 @@
+/home/sasha/Desktop/programming/huawei/build/CMakeFiles/MyExecutable.dir
+/home/sasha/Desktop/programming/huawei/build/CMakeFiles/edit_cache.dir
+/home/sasha/Desktop/programming/huawei/build/CMakeFiles/rebuild_cache.dir
